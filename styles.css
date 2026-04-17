@@ -26,19 +26,14 @@ hr {
 }
 
 main {
-    margin: 0 auto;
-    display: flex;
-    flex-wrap: wrap;
-    justify-content: center;
+    text-align: center;
 }
 
 section {
-    text-align: center;
-    padding: 50px 5px;
-    vertical-align: top;
     display: inline-block;
-    min-height: 100px;
-    width: 30%;
+    vertical-align: top;
+    width: 20%;
+    text-align: left;
 }
 
 ul {

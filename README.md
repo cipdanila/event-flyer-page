@@ -22,6 +22,7 @@ The objective was to create a structured event announcement using semantic HTML 
 - **Dynamic Math in CSS:** Calculating `min-height` by subtracting fixed padding from total viewport height.
 - **Relative Positioning:** Centering a block-level `body` using `margin: 0 auto`.
 - **Accessibility:** Ensuring images have meaningful descriptions and using proper heading hierarchies (`h1` -> `h2`).
+- **Layout Alignment:** Used `text-align: center` on a parent container to perfectly center inline-block child elements, ensuring a balanced and symmetrical flyer design.
 
 ---
 *Developed by Ciprian Danila as I explore the power of CSS functions and responsive units.*
